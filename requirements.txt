@@ -1,0 +1,4 @@
+docling
+requests
+sentence-transformers
+numpy
